@@ -1,0 +1,34 @@
+{
+  "title": "可拼接封存带的顺序完整性校验",
+  "cases": [
+    {
+      "id": "reference",
+      "input": {
+        "segments": [
+          "01",
+          "10"
+        ],
+        "recordedOrder": [
+          0,
+          1
+        ],
+        "revoke": null
+      }
+    },
+    {
+      "id": "boundary",
+      "input": {
+        "segments": [
+          "01",
+          "10"
+        ],
+        "recordedOrder": [
+          1,
+          0
+        ],
+        "revoke": 0
+      }
+    }
+  ],
+  "exercise": "相同长度的段互换后不能只比较无序校验值集合"
+}
