@@ -1,0 +1,47 @@
+{
+  "title": "sample: middle revocation plus one legal reuse",
+  "alphabet": "01",
+  "tape": "011001",
+  "tapeLength": 6,
+  "records": [
+    {
+      "id": "r00",
+      "start": 0,
+      "length": 2,
+      "checksum": "1000005"
+    },
+    {
+      "id": "r01",
+      "start": 2,
+      "length": 2,
+      "checksum": "2000007",
+      "withdrawn": true
+    },
+    {
+      "id": "r02",
+      "start": 4,
+      "length": 2,
+      "checksum": "1000005"
+    }
+  ],
+  "manifest": [
+    {
+      "recordId": "r00",
+      "atOffset": 0,
+      "claimedLength": 2
+    },
+    {
+      "recordId": "r02",
+      "atOffset": 4,
+      "claimedLength": 2
+    },
+    {
+      "recordId": "r00",
+      "atOffset": 4,
+      "reuse": true,
+      "claimedLength": 2
+    }
+  ],
+  "declaredRoot": "955675585029947697",
+  "declaredTapeRoot": "649851575875253804"
+}

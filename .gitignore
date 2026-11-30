@@ -5,3 +5,4 @@
 .claude/
 artifacts/
 __pycache__/
+bin/
